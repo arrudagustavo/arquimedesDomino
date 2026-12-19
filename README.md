@@ -4,6 +4,10 @@
 
 Assistente de inteligência matemática e estratégica para partidas presenciais de dominó (duplo-seis, 4 jogadores, duplas ou individual). Você registra no celular as jogadas e passes da mesa; o Arquimedes deduz quais distribuições de pedras ainda são possíveis, calcula probabilidades **exatas** de posse e recomenda as melhores jogadas.
 
+## Acesse
+
+**https://arrudagustavo.github.io/arquimedesDomino/** — publicado automaticamente pelo GitHub Actions a cada push na `main` (testes → build → GitHub Pages).
+
 ## Como usar
 
 ```powershell
